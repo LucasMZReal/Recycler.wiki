@@ -8,4 +8,4 @@ local ObjectRecycler = Recycler.new()
 
 And now, you're ready to go!
 
-> Go to API
+[> Go to API]()
