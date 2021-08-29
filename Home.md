@@ -1,3 +1,3 @@
-[> How to construct a Recycler](https://github.com/LucasMZReal/Recycler/wiki/Constructing-a-Recycler)
+[> How to construct a Recycler](https://github.com/LucasMZReal/Recycler/wiki/1.-Constructing-a-Recycler)
 
 [> API](https://github.com/LucasMZReal/Recycler/wiki/API)
